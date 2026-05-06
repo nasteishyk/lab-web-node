@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CV of Anastasiia Kletsko - Front-End Developer"
+    />
+    <title>CV | Anastasiia Kletsko</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div class="theme-toggle-container">
+      <button id="theme-toggle" class="btn-toggle">Змінити тему</button>
+    </div>
+
+    <header class="header">
+      <div class="header-content">
+        <h1>Anastasiia Kletsko</h1>
+        <h2>Front-End Developer</h2>
+      </div>
+    </header>
+
+    <main class="main-container">
+      <aside class="sidebar">
+        <div class="photo-container">
+          <img
+            src="./images/me.jpg"
+            alt="Anastasiia Kletsko"
+            class="profile-img"
+          />
+        </div>
+
+        <section class="contact-info">
+          <h3>Contact</h3>
+          <address>
+            <ul>
+              <li><strong>Phone:</strong> +380-967-263-302</li>
+              <li>
+                <strong>Email:</strong>
+                <a href="mailto:nastasia.kletsko@gmail.com"
+                  >nastasiia.kletsko@gmail.com</a
+                >
+              </li>
+              <li>
+                <strong>LinkedIn:</strong>
+                <a
+                  href="https://www.linkedin.com/in/anastasiia-kletsko"
+                  target="_blank"
+                  rel="noopener"
+                  >linkedin.com/in/anastasiia-kletsko</a
+                >
+              </li>
+              <li><strong>Location:</strong> Lviv, Ukraine</li>
+            </ul>
+          </address>
+        </section>
+
+        <section class="languages">
+          <h3>Languages</h3>
+          <ul>
+            <li>Ukrainian — Native</li>
+            <li>English — Intermediate</li>
+          </ul>
+        </section>
+
+        <section class="skills">
+          <h3>Skills</h3>
+          <ul class="skills-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>Next.js</li>
+            <li>Git / GitHub</li>
+            <li>SQL</li>
+            <li>Figma</li>
+            <li>C#</li>
+            <li>C++</li>
+          </ul>
+        </section>
+      </aside>
+
+      <div class="content">
+        <section class="summary">
+          <h3>Summary</h3>
+          <p>
+            Front-End Developer with practical experience in building responsive
+            and user-friendly web applications. Passionate about clean code,
+            accessibility and performance.
+          </p>
+        </section>
+
+        <section class="projects">
+          <h3>Project Experience</h3>
+          <article class="project-item">
+            <h4>EcoTote</h4>
+            <p><strong>Technologies:</strong> HTML, CSS, JavaScript, Vite</p>
+            <p>Worked as Scrum Master and Developer.</p>
+          </article>
+
+          <article class="project-item">
+            <h4>Booksy</h4>
+            <p><strong>Technologies:</strong> HTML, CSS, JavaScript, Vite</p>
+            <p>Developed dynamic categories and filtering system.</p>
+          </article>
+        </section>
+
+        <section class="comments-section">
+          <h3>Відгуки попередніх роботодавців (Варіант 10)</h3>
+          <div id="comments-container">Завантаження коментарів...</div>
+        </section>
+
+        <section class="education">
+          <h3>Education</h3>
+          <article class="edu-item">
+            <h4>Fullstack Developer</h4>
+            <p>IT School GoIT | 2025 — 2026</p>
+          </article>
+          <article class="edu-item">
+            <h4>Cybersecurity, Bachelor's Degree</h4>
+            <p>Lviv Polytechnic | 2024 — 2028</p>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <div id="contact-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-button">&times;</span>
+        <h3>Зворотній зв'язок</h3>
+        <p>Ви на сайті вже 1 хвилину! Маєте питання?</p>
+        <form id="feedback-form">
+          <input type="text" name="name" placeholder="Ваше ім’я" required />
+          <input type="email" name="email" placeholder="Ваш Email" required />
+          <input
+            type="text"
+            name="subject"
+            placeholder="Тема повідомлення"
+            required
+          />
+          <textarea
+            name="message"
+            rows="4"
+            placeholder="Ваше повідомлення"
+            required
+          ></textarea>
+          <button type="submit" class="submit-btn">Відправити</button>
+        </form>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>© 2026 Anastasiia Kletsko</p>
+      <div id="storage-info" class="storage-display"></div>
+    </footer>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
