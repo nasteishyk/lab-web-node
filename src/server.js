@@ -5,8 +5,8 @@ const contactRoutes = require("./routes/contact");
 
 const init = async () => {
   const server = Hapi.server({
-    port: 3000,
-    host: "localhost",
+    port: process.env.PORT || 3000,
+    host: process.env.NODE_ENV === 'production' ? '0.0.0.0' : 'localhost',
   });
 
   await server.register(Inert);
